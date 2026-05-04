@@ -1,0 +1,23 @@
+# Uploaded images (user-generated content)
+uploads/*
+!uploads/.gitkeep
+
+# Claude Code internal files
+.claude/
+
+# Local notes / credentials
+join.txt
+
+# Environment / local config
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
